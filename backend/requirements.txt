@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-socketio
+motor
+redis
+python-dotenv
+pymongo
+websocket-client
+requests
